@@ -48,4 +48,5 @@ func IsValidISBN(isbn string) bool {
 
 	// Valid ISBN-10 sum is divisible by 11
 	return sum%11 == 0
+
 }
