@@ -11,6 +11,7 @@ package isbnverifier
 // (d₁ * 10 + d₂ * 9 + d₃ * 8 + d₄ * 7 + d₅ * 6 + d₆ * 5 + d₇ * 4 + d₈ * 3 + d₉ * 2 + d₁₀ * 1) mod 11 == 0
 // If the result is 0, then it is a valid ISBN-10, otherwise it is invalid.
 func IsValidISBN(isbn string) bool {
+	//
 	pos := 0
 	sum := 0
 	for i := 0; i < len(isbn); i++ {
