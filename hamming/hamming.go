@@ -1,20 +1,20 @@
 package hamming
 
 import (
-    "unicode/utf8"
-    "errors"
+	"errors"
+	"unicode/utf8"
 )
 
 func Distance(a, b string) (int, error) {
-    cnt := 0
-    if utf8.RuneCountInString(a) != utf8.RuneCountInString(b) {
+	cnt := 0
+	if utf8.RuneCountInString(a) != utf8.RuneCountInString(b) {
 		return cnt, errors.New("Lengths differents")
 	}
-    
+
 	for index, _ := range a {
-        if a[index] != b[index] {
+		if a[index] != b[index] {
 			cnt++
-        } 
-    }
-    return cnt, nil
+		}
+	}
+	return cnt, nil
 }
